@@ -11,21 +11,25 @@ The file '[CharacterCreationSharedVisuals.lsx](https://github.com/SkyrimLL/Baldu
 
 The structure of the file refers to two changes - one 'good' and one 'evil':
 
-** Good  **         
+** Good  ** 
+`        
 > <node id="CharacterCreationSharedVisual">
 >      <attribute id="DisplayName" type="TranslatedString" handle="h97c322b2gce3bg41a2gb850g978db2a4ef4b" version="1"/>
 >      <attribute id="SlotName" type="FixedString" value="Hair"/>
 >      <attribute id="UUID" type="guid" value="e05b0f79-d3af-41eb-b0b2-1164b6f0debf"/>
 >      <attribute id="VisualResource" type="guid" value="fc10a6df-b9f3-79f3-eacc-b7fa7c27690a"/> 
 > </node>
+`
 
 ** Evil**
+`
 > <node id="CharacterCreationSharedVisual">
 >      <attribute id="DisplayName" type="TranslatedString" handle="h6b1dd2bdg5a14g4da4g8b18gcaf503a53621" version="1"/>
 >      <attribute id="SlotName" type="FixedString" value="Hair"/>
 >      <attribute id="UUID" type="guid" value="c7f78eb7-6858-4f02-836b-d8c8b56c34fc"/>
 >      <attribute id="VisualResource" type="guid" value="ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e"/> 
-> </node>`
+> </node>
+`
 
 Replace the value of **attribute id="VisualResource" type="guid" value="...replace this ID..."**
 
