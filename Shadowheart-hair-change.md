@@ -19,7 +19,7 @@ The structure of the file refers to two changes - one 'good' and one 'evil':
 >      <attribute id="VisualResource" type="guid" value="fc10a6df-b9f3-79f3-eacc-b7fa7c27690a"/> 
 > </node>
 
-**:Evil**
+** Evil**
 > <node id="CharacterCreationSharedVisual">
 >      <attribute id="DisplayName" type="TranslatedString" handle="h6b1dd2bdg5a14g4da4g8b18gcaf503a53621" version="1"/>
 >      <attribute id="SlotName" type="FixedString" value="Hair"/>
