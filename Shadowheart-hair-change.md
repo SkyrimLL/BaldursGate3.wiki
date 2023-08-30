@@ -12,19 +12,19 @@ The file '[CharacterCreationSharedVisuals.lsx](https://github.com/SkyrimLL/Baldu
 The structure of the file refers to two changes - one 'good' and one 'evil':
 
 **:: Good  **         
-`<node id="CharacterCreationSharedVisual">
-     <attribute id="DisplayName" type="TranslatedString" handle="h97c322b2gce3bg41a2gb850g978db2a4ef4b" version="1"/>
-     <attribute id="SlotName" type="FixedString" value="Hair"/>
-     <attribute id="UUID" type="guid" value="e05b0f79-d3af-41eb-b0b2-1164b6f0debf"/>
-     <attribute id="VisualResource" type="guid" value="fc10a6df-b9f3-79f3-eacc-b7fa7c27690a"/> 
-</node>`
+`<node id="CharacterCreationSharedVisual">`
+`     <attribute id="DisplayName" type="TranslatedString" handle="h97c322b2gce3bg41a2gb850g978db2a4ef4b" version="1"/>`
+`     <attribute id="SlotName" type="FixedString" value="Hair"/>`
+`     <attribute id="UUID" type="guid" value="e05b0f79-d3af-41eb-b0b2-1164b6f0debf"/>`
+`     <attribute id="VisualResource" type="guid" value="fc10a6df-b9f3-79f3-eacc-b7fa7c27690a"/> `
+`</node>`
 **:: Evil**
-`<node id="CharacterCreationSharedVisual">
-     <attribute id="DisplayName" type="TranslatedString" handle="h6b1dd2bdg5a14g4da4g8b18gcaf503a53621" version="1"/>
-     <attribute id="SlotName" type="FixedString" value="Hair"/>
-     <attribute id="UUID" type="guid" value="c7f78eb7-6858-4f02-836b-d8c8b56c34fc"/>
-     <attribute id="VisualResource" type="guid" value="ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e"/> 
-</node>`
+`<node id="CharacterCreationSharedVisual">`
+`     <attribute id="DisplayName" type="TranslatedString" handle="h6b1dd2bdg5a14g4da4g8b18gcaf503a53621" version="1"/>`
+`     <attribute id="SlotName" type="FixedString" value="Hair"/>`
+`     <attribute id="UUID" type="guid" value="c7f78eb7-6858-4f02-836b-d8c8b56c34fc"/>`
+`     <attribute id="VisualResource" type="guid" value="ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e"/> `
+`</node>`
 
 Replace the value of **attribute id="VisualResource" type="guid" value="...replace this ID..."**
 
@@ -32,26 +32,26 @@ Here are some IDs I tried:
 
 :: Origin
 `
-bf6ea9d0-db38-d44c-8cbd-12e6aca03044 - Gale
-12b9f717-05cc-71de-49ba-99650936e13c - 
-ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e - Shadowheart
-3492595f-9e1c-0047-8b0e-cba7761c338c - 
-29758028-6a43-03fd-a151-dc3ae251270f -  
+- bf6ea9d0-db38-d44c-8cbd-12e6aca03044 - Gale
+- 12b9f717-05cc-71de-49ba-99650936e13c - 
+- ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e - Shadowheart
+- 3492595f-9e1c-0047-8b0e-cba7761c338c - 
+- 29758028-6a43-03fd-a151-dc3ae251270f -  
 `
 
 :: Human size
 `
-361315b1-cb61-2ebb-0d3e-241bac8519f8 - Very short hair curly - HAIR_HUM_MS_Afro_Short_A
-cb29b021-41ac-0df2-1199-9bb43ba09961 - Gith Voss hair
-52c0c9e5-208d-f3ec-fce0-ccafed028a2a - Druid Kagha hair
-900d0038-2bc2-3377-6cd1-a16c31dea110 - Short bun, Mawhawk top
-841c4933-cdce-ae88-fdda-9347d1fc0b48 - Shaved, Mawhawk top
-a7104e13-3acf-cbdd-c489-5bb148a7e043 - Twin buns, Twin pigtails
-588b3a58-bcf1-b2be-ba70-98bc821c64d3 - Long, simple ponytail - HAIR_HUM_F_Straight_Long_C_Spring_Base
-96a2fca5-d197-dc1b-f902-937bd27e7c9c - HAIR_HUM_F_Orin_Base
-431a177b-bfc1-9b81-fd06-77152f1cfe2f - Big ponytail, side braid - HAIR_HUM_F_Straight_Long_B_Spring_Base
-bb546c74-6f66-7467-effb-99d66b559695 - Short, bob cut - HAIR_HUM_F_Straight_Short_G
-fc10a6df-b9f3-79f3-eacc-b7fa7c27690a - Long, over face - HAIR_HUM_f_straight_long_d
+- 361315b1-cb61-2ebb-0d3e-241bac8519f8 - Very short hair curly - HAIR_HUM_MS_Afro_Short_A
+- cb29b021-41ac-0df2-1199-9bb43ba09961 - Gith Voss hair
+- 52c0c9e5-208d-f3ec-fce0-ccafed028a2a - Druid Kagha hair
+- 900d0038-2bc2-3377-6cd1-a16c31dea110 - Short bun, Mawhawk top
+- 841c4933-cdce-ae88-fdda-9347d1fc0b48 - Shaved, Mawhawk top
+- a7104e13-3acf-cbdd-c489-5bb148a7e043 - Twin buns, Twin pigtails
+- 588b3a58-bcf1-b2be-ba70-98bc821c64d3 - Long, simple ponytail - HAIR_HUM_F_Straight_Long_C_Spring_Base
+- 96a2fca5-d197-dc1b-f902-937bd27e7c9c - HAIR_HUM_F_Orin_Base
+- 431a177b-bfc1-9b81-fd06-77152f1cfe2f - Big ponytail, side braid - HAIR_HUM_F_Straight_Long_B_Spring_Base
+- bb546c74-6f66-7467-effb-99d66b559695 - Short, bob cut - HAIR_HUM_F_Straight_Short_G
+- fc10a6df-b9f3-79f3-eacc-b7fa7c27690a - Long, over face - HAIR_HUM_f_straight_long_d
 `
 
 3- If you want to change the hair style to something else, you will have to install modding tools and extract files from the game.
