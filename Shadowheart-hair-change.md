@@ -11,7 +11,8 @@ The file '[CharacterCreationSharedVisuals.lsx](https://github.com/SkyrimLL/Baldu
 
 The structure of the file refers to two changes - one 'good' and one 'evil':
 
-** Good  ** 
+**Good**
+
 ```xml
 <node id="CharacterCreationSharedVisual">
      <attribute id="DisplayName" type="TranslatedString" handle="h97c322b2gce3bg41a2gb850g978db2a4ef4b" version="1"/>
@@ -21,7 +22,8 @@ The structure of the file refers to two changes - one 'good' and one 'evil':
 </node>
 ```
 
-** Evil**
+**Evil**
+
 ```xml
 <node id="CharacterCreationSharedVisual">
      <attribute id="DisplayName" type="TranslatedString" handle="h6b1dd2bdg5a14g4da4g8b18gcaf503a53621" version="1"/>
