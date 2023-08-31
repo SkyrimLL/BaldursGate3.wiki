@@ -76,4 +76,10 @@ Follow the instruction to extract the .pak files and create an index, then look 
 
 This file includes the mappings between the files names for the hair meshes and their internal ID.
 For most of the Hair references, you will need to use the value of 'ID'
-For complex hair with physics animation, you will need to use the value of 'PreviewVisualResource' (there is also an ID for these type of hair but I didn't try that.. it could work as well).
+For complex hair with physics animation, you will need to use the value of 'PreviewVisualResource' (there is also an ID for these type of hair but it doesn't work).
+
+## How do I keep her hair black with a new style? (instead of blonde)
+
+Use the main package from this mod:
+
+[Back To Black](https://www.nexusmods.com/baldursgate3/mods/932)
