@@ -38,7 +38,7 @@ Replace the value of **attribute id="VisualResource" type="guid" value="...repla
 
 Here are some IDs I tried:
 
-:: Origin
+**Origin**
 
 * bf6ea9d0-db38-d44c-8cbd-12e6aca03044 - Gale
 * 12b9f717-05cc-71de-49ba-99650936e13c - 
@@ -47,7 +47,7 @@ Here are some IDs I tried:
 * 29758028-6a43-03fd-a151-dc3ae251270f -  
 
 
-:: Human size
+**Human size**
 
 * 361315b1-cb61-2ebb-0d3e-241bac8519f8 - Very short hair curly - HAIR_HUM_MS_Afro_Short_A
 * cb29b021-41ac-0df2-1199-9bb43ba09961 - Gith Voss hair
