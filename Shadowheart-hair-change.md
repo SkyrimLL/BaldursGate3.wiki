@@ -5,11 +5,13 @@ I thought the change didn't go far enough, so I research how to replace her hair
 
 1- Download the files from this folder: [https://github.com/SkyrimLL/BaldursGate3/tree/main/ShadowheartAltHair](https://github.com/SkyrimLL/BaldursGate3/tree/main/ShadowheartAltHair)
 
-2- Copy the file '[CharacterCreationSharedVisuals.lsx](https://github.com/SkyrimLL/BaldursGate3/blob/main/ShadowheartAltHair/Data/Public/GustavDev/CharacterCreation/CharacterCreationSharedVisuals.lsx)' is all you need to customize her hair style.
+2- Copy the file '[CharacterCreationSharedVisuals.lsx](https://github.com/SkyrimLL/BaldursGate3/blob/main/ShadowheartAltHair/Data/Public/GustavDev/CharacterCreation/CharacterCreationSharedVisuals.lsx)' 
 
 Put the file in this folder:
 
 `Steam\steamapps\common\Baldurs Gate 3\Data\Public\GustavDev\CharacterCreation`
+
+It is all you need to customize her hair style.
 
 The structure of the file refers to two changes - one 'good' and one 'evil':
 
