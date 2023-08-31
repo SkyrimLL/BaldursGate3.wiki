@@ -39,16 +39,16 @@ Replace the value of **attribute id="VisualResource" type="guid" value="...repla
 Here are some IDs I tried:
 
 :: Origin
-`
+
 * bf6ea9d0-db38-d44c-8cbd-12e6aca03044 - Gale
 * 12b9f717-05cc-71de-49ba-99650936e13c - 
 * ce0bd2bc-aa50-13d6-ac50-5a5da4e6f38e - Shadowheart
 * 3492595f-9e1c-0047-8b0e-cba7761c338c - 
 * 29758028-6a43-03fd-a151-dc3ae251270f -  
-`
+
 
 :: Human size
-`
+
 * 361315b1-cb61-2ebb-0d3e-241bac8519f8 - Very short hair curly - HAIR_HUM_MS_Afro_Short_A
 * cb29b021-41ac-0df2-1199-9bb43ba09961 - Gith Voss hair
 * 52c0c9e5-208d-f3ec-fce0-ccafed028a2a - Druid Kagha hair
@@ -62,7 +62,7 @@ Here are some IDs I tried:
 * fc10a6df-b9f3-79f3-eacc-b7fa7c27690a - Long, over face - HAIR_HUM_f_straight_long_d
 * 7e3213ea-5021-9afd-59a5-721ba664894e - Simple Fighter pony tail
 * 328ac047-457b-298e-de73-bf50456c1af3 - Bushy Fighter pony tail
-`
+
 
 3- If you want to change the hair style to something else, you will have to install modding tools and extract files from the game.
 
